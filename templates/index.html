@@ -1,0 +1,9 @@
+<!-- templates/index.html -->
+{% extends 'base.html' %}
+
+{% block title %}{{ content.title }}{% endblock %}
+{% block description %}{{ content.description }}{% endblock %}
+
+{% block content %}
+    {{ content.content | safe }}
+{% endblock %}
